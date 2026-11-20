@@ -57,6 +57,15 @@ A tool's results and summaries stay in ts5-tui's chat and aren't shown on the ph
 
 With the always-on service, your chat page chats stay apart from ts5-tui's for now.
 
+## Tasks
+
+From 1.4.0. The **Tasks** tab is for [unattended tasks](Using-the-terminal-app#unattended-tasks): jobs the model works on by itself in the sandbox.
+
+- **New task:** write what the model should do and tap **Start**. **Add files** first hands it files from the phone (64 MB each, 256 MB together); the model finds them in `task-files`. It runs in the folder ts5-tui was started in, with the limits from ts5-tui's settings.
+- **Running:** its goal, its step and time, and its latest steps as they happen. **Stop**, tapped twice, ends it.
+- **Earlier:** the tasks before it, how each ended and its report.
+- **A notification when it ends**, however it ended, with its goal and its report, on every device that takes notifications. Tapping it opens this tab.
+
 ## Notifications
 
 When an answer finishes while the app is away (the iPhone's Home Screen app sent to the background, or the phone locked), you get a notification and a count on the app's icon. That works for the chat page and for ts5-tui in the browser terminal's app. The PS5 finishes a chat page answer even after the phone has left, and keeps it in the chat; a tap on the notification opens that chat, or ts5-tui.
